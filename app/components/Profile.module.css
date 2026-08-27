@@ -1,0 +1,17 @@
+.wrapper {
+  width: 320px;
+  border: 2px dashed var(--wine);
+  border-radius: 18px;
+  padding: 28px 24px 32px;
+  background: rgba(250, 243, 232, 0.6);
+  text-align: center;
+}
+
+.title {
+  font-family: "Fraunces", serif;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: var(--wine-dark);
+  margin: 0 0 20px;
+  letter-spacing: 0.02em;
+}
